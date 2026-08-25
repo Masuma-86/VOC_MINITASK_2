@@ -1,0 +1,4 @@
+Title,Type,Department,Location,Mode,Experience,Duration,Skills,Description,Deadline,ApplyLink,Status
+Frontend Developer,Internship,Development,Hyderabad,Remote,Beginner,2 Months,"React, JavaScript, CSS","Build and maintain modern web applications.","30/09/2026",https://example.com,Active
+Python Developer,Job,Engineering,Remote,Remote,1+ Year,Full Time,"Python, Django, SQL","Develop and maintain backend applications.","15/09/2026",https://example.com,Active
+UI/UX Designer,Internship,Design,Hyderabad,Hybrid,Beginner,4 Months,"Figma, UI Design, UX","Design engaging digital experiences.","20/09/2026",https://example.com,Closed
